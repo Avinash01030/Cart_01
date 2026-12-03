@@ -4,7 +4,7 @@
 
 This is a beginner-level shoe card project created using HTML and CSS.
 
-#Technologies Used
+##Technologies Used##
 
 -HTML5-
 
@@ -16,7 +16,7 @@ This is a beginner-level shoe card project created using HTML and CSS.
 
 -box Shadow-
 
-#Current Status
+##Current Status##
 
 Basic UI completed
 CSS styling completed
